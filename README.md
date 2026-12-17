@@ -59,7 +59,7 @@ The planned technologies include:
 
 - **Programming Language:** Python
 - **Data Processing:** Pandas, NumPy
-- **Machine Learning:** Scikit-learn, XGBoost (if suitable)
+- **Machine Learning:** Scikit-learn, XGBoost 
 - **Explainable AI:** SHAP
 - **Frontend / Dashboard:** Streamlit
 - **Data Visualisation:** Plotly
@@ -74,7 +74,7 @@ The project mainly focuses on data quality, weekly engagement analysis, withdraw
 
 ## Project Status
 
-ENGAGEWISE is currently under development as part of an undergraduate Data Science project.
+ENGAGEWISE is currently under development as part of an undergraduate Technology Challenge Competition project.
 
 Features and technologies may be updated as the project progresses.
 
