@@ -55,14 +55,14 @@ Other compatible LMS-exported datasets may also be considered during development
 
 ## Technology Stack
 
-The planned technologies include:
+The planned and active technologies include:
 
 - **Programming Language:** Python
 - **Data Processing:** Pandas, NumPy
-- **Machine Learning:** Scikit-learn, XGBoost 
-- **Explainable AI:** SHAP
-- **Frontend / Dashboard:** Streamlit
-- **Data Visualisation:** Plotly
+- **Machine Learning:** Scikit-learn, XGBoost
+- **Explainable AI:** Feature drivers / model importances (SHAP optional during integration)
+- **Frontend / Dashboard:** Web app UI (aligned with Figma / `IX-5`; Streamlit noted only as an early prototype option)
+- **Data Visualisation:** Plotly / charting components
 - **Database:** SQLite / PostgreSQL
 - **Version Control:** Git and GitHub
 
@@ -74,13 +74,25 @@ The project mainly focuses on data quality, weekly engagement analysis, withdraw
 
 ## Project Status
 
-ENGAGEWISE is currently under development as part of an undergraduate Technology Challenge Competition project.
+ENGAGEWISE is currently under development as part of a six-member undergraduate Technology Challenge Competition project at SLTC Research University.
 
-Features and technologies may be updated as the project progresses.
+Features, schemas, and technologies are updated as `IX-4` and `IX-5` progress.
 
-## Project Team
+## Model Evaluation Summary (Week 6 Baseline & Extensions)
 
-Developed by a team of six undergraduate students as part of the Technology Challenge Competition module at SLTC Research University.
+### Multi-Cutoff Comparison (`ddd_2014j`, Logistic Regression)
+- **Week 4** (1,463 active, 21.0% withdrawn): ROC-AUC `0.740`, PR-AUC `0.381`, Recall `0.820`, Precision `0.347`, F1 `0.488`
+- **Week 6** (1,448 active, 20.2% withdrawn): ROC-AUC `0.761`, PR-AUC `0.403`, Recall `0.690`, Precision `0.360`, F1 `0.473`
+- **Week 8** (1,417 active, 18.4% withdrawn): ROC-AUC `0.768`, PR-AUC `0.356`, Recall `0.769`, Precision `0.331`, F1 `0.462`
+
+Takeaway: ROC-AUC rises across cut-offs, while **Week 6** hits the strongest PR-AUC (`0.403`) for balancing early intervention and signal quality.
+
+### Cross-Course Generalization (Week 6, Logistic Regression)
+- **Train `ddd_2014j` -> Test `bbb_2013b`** (1,504 active): ROC-AUC `0.635`, PR-AUC `0.226`, Recall `0.942`, Precision `0.183`, F1 `0.306`
+- **Train `ddd_2014j` -> Test `fff_2013b`** (1,432 active): ROC-AUC `0.668`, PR-AUC `0.285`, Recall `0.559`, Precision `0.257`, F1 `0.352`
+- **Combined 3 Cohorts (80/20 split)** (877 test): ROC-AUC `0.665`, PR-AUC `0.287`, Recall `0.562`, Precision `0.273`, F1 `0.368`
+
+Takeaway: Generalization drops outside `ddd_2014j`, supporting course/cohort-aware context and evidence gating in ENGAGEWISE rather than relying on a single uncalibrated global model.
 
 ---
 
