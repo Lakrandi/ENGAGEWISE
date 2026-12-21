@@ -1,0 +1,182 @@
+[
+  {
+    "id_student": 611800,
+    "cohort": "ddd_2014j",
+    "cutoff_week": 6,
+    "withdrawal_probability": 0.5084,
+    "risk_band": "Medium Risk",
+    "evidence_status": "Sufficient",
+    "top_risk_drivers": [
+      "clicks_w3",
+      "clicks_w2",
+      "homepage_clicks_w6"
+    ],
+    "top_protective_drivers": [
+      "avg_score_w6",
+      "assess_count_w6",
+      "clicks_w5"
+    ]
+  },
+  {
+    "id_student": 677374,
+    "cohort": "ddd_2014j",
+    "cutoff_week": 6,
+    "withdrawal_probability": 0.5538,
+    "risk_band": "Medium Risk",
+    "evidence_status": "Sufficient",
+    "top_risk_drivers": [
+      "clicks_w3",
+      "clicks_w2",
+      "homepage_clicks_w6"
+    ],
+    "top_protective_drivers": [
+      "avg_score_w6",
+      "assess_count_w6",
+      "clicks_w5"
+    ]
+  },
+  {
+    "id_student": 469624,
+    "cohort": "ddd_2014j",
+    "cutoff_week": 6,
+    "withdrawal_probability": 0.4402,
+    "risk_band": "Medium Risk",
+    "evidence_status": "Sufficient",
+    "top_risk_drivers": [
+      "clicks_w3",
+      "clicks_w2",
+      "homepage_clicks_w6"
+    ],
+    "top_protective_drivers": [
+      "avg_score_w6",
+      "assess_count_w6",
+      "clicks_w5"
+    ]
+  },
+  {
+    "id_student": 689921,
+    "cohort": "ddd_2014j",
+    "cutoff_week": 6,
+    "withdrawal_probability": 0.5175,
+    "risk_band": "Medium Risk",
+    "evidence_status": "Sufficient",
+    "top_risk_drivers": [
+      "clicks_w3",
+      "clicks_w2",
+      "homepage_clicks_w6"
+    ],
+    "top_protective_drivers": [
+      "avg_score_w6",
+      "assess_count_w6",
+      "clicks_w5"
+    ]
+  },
+  {
+    "id_student": 577751,
+    "cohort": "ddd_2014j",
+    "cutoff_week": 6,
+    "withdrawal_probability": 0.6377,
+    "risk_band": "Medium Risk",
+    "evidence_status": "Sufficient",
+    "top_risk_drivers": [
+      "clicks_w3",
+      "clicks_w2",
+      "homepage_clicks_w6"
+    ],
+    "top_protective_drivers": [
+      "avg_score_w6",
+      "assess_count_w6",
+      "clicks_w5"
+    ]
+  },
+  {
+    "id_student": 399628,
+    "cohort": "ddd_2014j",
+    "cutoff_week": 6,
+    "withdrawal_probability": 0.4332,
+    "risk_band": "Medium Risk",
+    "evidence_status": "Sufficient",
+    "top_risk_drivers": [
+      "clicks_w3",
+      "clicks_w2",
+      "homepage_clicks_w6"
+    ],
+    "top_protective_drivers": [
+      "avg_score_w6",
+      "assess_count_w6",
+      "clicks_w5"
+    ]
+  },
+  {
+    "id_student": 588240,
+    "cohort": "ddd_2014j",
+    "cutoff_week": 6,
+    "withdrawal_probability": 0.3503,
+    "risk_band": "Low Risk",
+    "evidence_status": "Sufficient",
+    "top_risk_drivers": [
+      "clicks_w3",
+      "clicks_w2",
+      "homepage_clicks_w6"
+    ],
+    "top_protective_drivers": [
+      "avg_score_w6",
+      "assess_count_w6",
+      "clicks_w5"
+    ]
+  },
+  {
+    "id_student": 698399,
+    "cohort": "ddd_2014j",
+    "cutoff_week": 6,
+    "withdrawal_probability": 0.7312,
+    "risk_band": "High Risk",
+    "evidence_status": "Sufficient",
+    "top_risk_drivers": [
+      "clicks_w3",
+      "clicks_w2",
+      "homepage_clicks_w6"
+    ],
+    "top_protective_drivers": [
+      "avg_score_w6",
+      "assess_count_w6",
+      "clicks_w5"
+    ]
+  },
+  {
+    "id_student": 696415,
+    "cohort": "ddd_2014j",
+    "cutoff_week": 6,
+    "withdrawal_probability": 0.4195,
+    "risk_band": "Medium Risk",
+    "evidence_status": "Sufficient",
+    "top_risk_drivers": [
+      "clicks_w3",
+      "clicks_w2",
+      "homepage_clicks_w6"
+    ],
+    "top_protective_drivers": [
+      "avg_score_w6",
+      "assess_count_w6",
+      "clicks_w5"
+    ]
+  },
+  {
+    "id_student": 676787,
+    "cohort": "ddd_2014j",
+    "cutoff_week": 6,
+    "withdrawal_probability": 0.4133,
+    "risk_band": "Medium Risk",
+    "evidence_status": "Sufficient",
+    "top_risk_drivers": [
+      "clicks_w3",
+      "clicks_w2",
+      "homepage_clicks_w6"
+    ],
+    "top_protective_drivers": [
+      "avg_score_w6",
+      "assess_count_w6",
+      "clicks_w5"
+    ]
+  }
+]
